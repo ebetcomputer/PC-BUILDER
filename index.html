@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulasi Rakit PC</title>
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🖥️ PC Plan Builder 🖥️</h1>
+        <p>Pilih Komponen Sesuai Budget Anda.</p>
+        
+        <div class="main-layout">
+            <div class="configurator">
+
+                <div class="form-group">
+                    <label>MotherBoard</label>
+                    <select id="mobo" class="component-select"></select>
+                </div>
+
+                <div class="form-group">
+                    <label>Prosesor (CPU)</label>
+                    <select id="cpu" class="component-select"></select>
+                </div>
+
+                <div class="form-group">
+                    <label>Kartu Grafis (GPU)</label>
+                    <select id="gpu" class="component-select"></select>
+                </div>
+
+                <div class="form-group">
+                    <label>Memori (RAM)</label>
+                    <select id="ram" class="component-select"></select>
+                </div>
+
+                 <div class="form-group">
+                    <label>Penyimpanan (SSD/HDD)</label>
+                    <select id="storage" class="component-select"></select>
+                </div>
+
+                <div class="form-group">
+                    <label>Power Supply (PSU)</label>
+                    <select id="psu" class="component-select"></select>
+                </div>
+
+                 <div class="form-group">
+                    <label>CPU FAN (Heatsink)</label>
+                    <select id="heatsink" class="component-select"></select>
+                </div>
+
+                 <div class="form-group">
+                    <label>Chasing</label>
+                    <select id="chasing" class="component-select"></select>
+                </div>
+
+                 <div class="form-group">
+                    <label>LCD Monitor</label>
+                    <select id="lcd" class="component-select"></select>
+                </div>
+
+                 <div class="form-group">
+                    <label>Keyboard + Mouse</label>
+                    <select id="keyb" class="component-select"></select>
+                </div>
+            </div>
+
+            <div class="summary-card">
+                <h3>Ringkasan Estimasi</h3>
+                <hr>
+                <div class="price-row">
+                    <span>Total Biaya:</span>
+                    <span id="total-price" class="price-tag">Rp 0</span>
+                </div>
+                <button id="reset-btn">Reset Rakitan</button>
+                <button id="pdf-btn" style="background: #27ae60; margin-top: 10px;">Simpan sebagai PDF</button>
+                <button id="shop-btn" style="background: #dc73f1; margin-top: 10px;" href=""><a href="https://vt.tokopedia.com/t/ZS9dYAbmFgCEg-AXfBg/">Belanja</a></button>
+            </div>
+        </div>
+    </div>
+    <div class="tips-trick">
+        <p>Tips Membeli:
+Kompatibilitas: Pastikan chipset mendukung generasi prosesor Anda. Contoh: Chipset H110 (Gen 6/7) tidak bisa menjalankan prosesor Gen 8/9 meskipun jumlah pin soketnya sama (LGA 1151).</p>
+
+<p>RAM: Generasi 4-9 umumnya menggunakan DDR3 atau DDR4. Mulai Generasi 12 ke atas, tersedia pilihan motherboard DDR4 atau DDR5 (tidak bisa silang).</p>
+
+<p>Kondisi: Untuk motherboard tua (Gen 4-7), disarankan mencari yang masih memiliki garansi toko minimal 1 bulan untuk memastikan stabilitas kapasitornya.</p>
+<p>**Harga Bisa Berubah Sesuai Masing-masing Toko.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
